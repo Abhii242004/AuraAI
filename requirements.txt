@@ -1,0 +1,12 @@
+fastapi==0.120.0
+uvicorn==0.23.2
+python-multipart>=0.0.7
+pydantic>=2.9.2
+opencv-python>=4.8.1
+numpy>=1.26.4
+Pillow>=10.1.0
+pytesseract>=0.3.13
+ollama>=0.6.1
+faiss-cpu>=1.7.4
+sentence-transformers>=2.2.2
+torch>=2.1.0
